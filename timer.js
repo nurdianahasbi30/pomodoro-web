@@ -1,1 +1,1 @@
-let seconds=1500;export function tick(){seconds-=1;return seconds;}
+let seconds=1500,handle=null;export function start(){if(handle)return;handle=setInterval(()=>seconds--,1000);}export function pause(){clearInterval(handle);handle=null;}export function reset(){pause();seconds=1500;}
