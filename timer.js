@@ -1,1 +1,1 @@
-let seconds=1500,handle=null;export function start(){if(handle)return;handle=setInterval(()=>seconds--,1000);}export function pause(){clearInterval(handle);handle=null;}export function reset(){pause();seconds=1500;}
+import { MODES } from './modes.js';let seconds=MODES.work*60,handle=null;export function start(){if(handle)return;handle=setInterval(()=>seconds--,1000);}export function pause(){clearInterval(handle);handle=null;}export function reset(){pause();seconds=MODES.work*60;}
