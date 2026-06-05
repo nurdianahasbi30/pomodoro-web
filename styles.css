@@ -1,1 +1,1 @@
-body{display:flex;justify-content:center;align-items:center;min-height:100vh;font-family:sans-serif;}
+body{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:100vh;font-family:sans-serif;}#display{display:block;width:180px;height:180px;line-height:180px;text-align:center;border:8px solid tomato;border-radius:50%;}
