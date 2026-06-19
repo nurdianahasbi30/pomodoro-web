@@ -1,3 +1,3 @@
 # pomodoro-web
 
-Browser pomodoro timer.
+Work/break timer with local settings.
